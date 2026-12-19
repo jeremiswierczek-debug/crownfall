@@ -1,0 +1,431 @@
+{
+  "entity.galeborn_wyvern.ambient": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.ambient",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.ambient",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.roar": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.roar",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.growl",
+        "type": "event",
+        "pitch": 1.15,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.hurt": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.hurt",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.hurt",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.death": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.death",
+    "sounds": [
+      {
+        "name": "minecraft:entity.wither.death",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.flap": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.flap",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.flap",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.gust": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.gust",
+    "sounds": [
+      {
+        "name": "minecraft:entity.breeze.shoot",
+        "type": "event",
+        "pitch": 0.7,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.screech": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.screech",
+    "sounds": [
+      {
+        "name": "minecraft:entity.phantom.swoop",
+        "type": "event",
+        "pitch": 0.6,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.galeborn_wyvern.impact": {
+    "subtitle": "subtitles.crownfall.entity.galeborn_wyvern.impact",
+    "sounds": [
+      {
+        "name": "minecraft:item.mace.smash_ground_heavy",
+        "type": "event",
+        "pitch": 0.7,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.ambient": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.ambient",
+    "sounds": [
+      {
+        "name": "minecraft:entity.allay.ambient_without_item",
+        "type": "event",
+        "pitch": 0.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.hurt": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.hurt",
+    "sounds": [
+      {
+        "name": "minecraft:entity.vex.hurt",
+        "type": "event",
+        "pitch": 0.6,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.death": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.death",
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.death",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.cast": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.cast",
+    "sounds": [
+      {
+        "name": "minecraft:entity.evoker.cast_spell",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.teleport": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.teleport",
+    "sounds": [
+      {
+        "name": "minecraft:entity.illusioner.mirror_move",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.scream": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.scream",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ghast.scream",
+        "type": "event",
+        "pitch": 0.6,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hollow_queen.nova": {
+    "subtitle": "subtitles.crownfall.entity.hollow_queen.nova",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_cluster.break",
+        "type": "event",
+        "pitch": 0.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crowned_sentinel.ambient": {
+    "subtitle": "subtitles.crownfall.entity.crowned_sentinel.ambient",
+    "sounds": [
+      {
+        "name": "minecraft:entity.wither_skeleton.ambient",
+        "type": "event",
+        "pitch": 0.7,
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.crowned_sentinel.hurt": {
+    "subtitle": "subtitles.crownfall.entity.crowned_sentinel.hurt",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.hurt",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crowned_sentinel.death": {
+    "subtitle": "subtitles.crownfall.entity.crowned_sentinel.death",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.death",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crowned_sentinel.step": {
+    "subtitle": "subtitles.crownfall.entity.crowned_sentinel.step",
+    "sounds": [
+      {
+        "name": "minecraft:entity.iron_golem.step",
+        "type": "event",
+        "pitch": 1.6,
+        "volume": 0.5
+      }
+    ]
+  },
+  "entity.crowned_sentinel.swing": {
+    "subtitle": "subtitles.crownfall.entity.crowned_sentinel.swing",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "type": "event",
+        "pitch": 0.8,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.shardling.ambient": {
+    "subtitle": "subtitles.crownfall.entity.shardling.ambient",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.shardling.hurt": {
+    "subtitle": "subtitles.crownfall.entity.shardling.hurt",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.hit",
+        "type": "event",
+        "pitch": 1.4,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.shardling.death": {
+    "subtitle": "subtitles.crownfall.entity.shardling.death",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_cluster.break",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crystal_wisp.ambient": {
+    "subtitle": "subtitles.crownfall.entity.crystal_wisp.ambient",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "pitch": 0.8,
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.crystal_wisp.hurt": {
+    "subtitle": "subtitles.crownfall.entity.crystal_wisp.hurt",
+    "sounds": [
+      {
+        "name": "minecraft:entity.allay.hurt",
+        "type": "event",
+        "pitch": 1.4,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crystal_wisp.death": {
+    "subtitle": "subtitles.crownfall.entity.crystal_wisp.death",
+    "sounds": [
+      {
+        "name": "minecraft:entity.allay.death",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crystal_wisp.shoot": {
+    "subtitle": "subtitles.crownfall.entity.crystal_wisp.shoot",
+    "sounds": [
+      {
+        "name": "minecraft:entity.evoker.cast_spell",
+        "type": "event",
+        "pitch": 1.8,
+        "volume": 0.8
+      }
+    ]
+  },
+  "hazard.warn": {
+    "subtitle": "subtitles.crownfall.hazard.warn",
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 1.5,
+        "volume": 0.7
+      }
+    ]
+  },
+  "hazard.storm_strike": {
+    "subtitle": "subtitles.crownfall.hazard.storm_strike",
+    "sounds": [
+      {
+        "name": "minecraft:entity.lightning_bolt.impact",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 1.0
+      }
+    ]
+  },
+  "hazard.eruption": {
+    "subtitle": "subtitles.crownfall.hazard.eruption",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_cluster.break",
+        "type": "event",
+        "pitch": 0.6,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.crystal_shard.impact": {
+    "subtitle": "subtitles.crownfall.entity.crystal_shard.impact",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.break",
+        "type": "event",
+        "pitch": 1.4,
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.gale_orb.impact": {
+    "subtitle": "subtitles.crownfall.entity.gale_orb.impact",
+    "sounds": [
+      {
+        "name": "minecraft:entity.wind_charge.wind_burst",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "item.crownbreaker.slam": {
+    "subtitle": "subtitles.crownfall.item.crownbreaker.slam",
+    "sounds": [
+      {
+        "name": "minecraft:item.mace.smash_ground_heavy",
+        "type": "event",
+        "pitch": 0.8,
+        "volume": 1.0
+      }
+    ]
+  },
+  "item.relic.equip": {
+    "subtitle": "subtitles.crownfall.item.relic.equip",
+    "sounds": [
+      {
+        "name": "minecraft:block.end_portal_frame.fill",
+        "type": "event",
+        "pitch": 1.3,
+        "volume": 1.0
+      }
+    ]
+  },
+  "item.stormseeker_sigil.use": {
+    "subtitle": "subtitles.crownfall.item.stormseeker_sigil.use",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.activate",
+        "type": "event",
+        "pitch": 1.6,
+        "volume": 1.0
+      }
+    ]
+  },
+  "boss.intro": {
+    "subtitle": "subtitles.crownfall.boss.intro",
+    "sounds": [
+      {
+        "name": "minecraft:entity.wither.spawn",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 0.5
+      }
+    ]
+  },
+  "boss.phase": {
+    "subtitle": "subtitles.crownfall.boss.phase",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_boom",
+        "type": "event",
+        "pitch": 1.2,
+        "volume": 1.0
+      }
+    ]
+  },
+  "boss.victory": {
+    "subtitle": "subtitles.crownfall.boss.victory",
+    "sounds": [
+      {
+        "name": "minecraft:ui.toast.challenge_complete",
+        "type": "event",
+        "pitch": 1.0,
+        "volume": 1.0
+      }
+    ]
+  },
+  "block.summon": {
+    "subtitle": "subtitles.crownfall.block.summon",
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.set_spawn",
+        "type": "event",
+        "pitch": 0.7,
+        "volume": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "crownfall:skycrystal_block"
+    }
+  ],
+  "result": {
+    "id": "crownfall:skycrystal",
+    "count": 9
+  }
+}

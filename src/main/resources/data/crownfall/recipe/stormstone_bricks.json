@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "crownfall:stormstone"
+    }
+  },
+  "result": {
+    "id": "crownfall:stormstone_bricks",
+    "count": 4
+  }
+}

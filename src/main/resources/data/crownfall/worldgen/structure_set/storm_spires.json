@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "crownfall:storm_spire",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 32,
+    "separation": 12,
+    "salt": 748201933
+  }
+}

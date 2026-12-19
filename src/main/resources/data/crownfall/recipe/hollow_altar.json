@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "BXB",
+    "BBB"
+  ],
+  "key": {
+    "S": {
+      "item": "crownfall:skycrystal"
+    },
+    "C": {
+      "item": "crownfall:chiseled_stormstone"
+    },
+    "X": {
+      "item": "crownfall:skycrystal_block"
+    },
+    "B": {
+      "item": "crownfall:stormstone_bricks"
+    }
+  },
+  "result": {
+    "id": "crownfall:hollow_altar",
+    "count": 1
+  }
+}

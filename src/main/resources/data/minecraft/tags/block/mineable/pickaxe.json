@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "crownfall:stormstone",
+    "crownfall:stormstone_bricks",
+    "crownfall:chiseled_stormstone",
+    "crownfall:skycrystal_ore",
+    "crownfall:skycrystal_block",
+    "crownfall:storm_crystal",
+    "crownfall:wyvern_roost",
+    "crownfall:hollow_altar"
+  ]
+}

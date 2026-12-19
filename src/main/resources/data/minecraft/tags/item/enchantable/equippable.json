@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "crownfall:skycrystal_helmet",
+    "crownfall:skycrystal_chestplate",
+    "crownfall:skycrystal_leggings",
+    "crownfall:skycrystal_boots"
+  ]
+}

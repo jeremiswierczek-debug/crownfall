@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "BXB",
+    "BBB"
+  ],
+  "key": {
+    "S": {
+      "item": "crownfall:skycrystal"
+    },
+    "X": {
+      "item": "crownfall:skycrystal_block"
+    },
+    "B": {
+      "item": "crownfall:stormstone_bricks"
+    }
+  },
+  "result": {
+    "id": "crownfall:wyvern_roost",
+    "count": 1
+  }
+}

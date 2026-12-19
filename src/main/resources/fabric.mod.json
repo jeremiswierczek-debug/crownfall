@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "crownfall",
+  "version": "${version}",
+  "name": "Crownfall",
+  "description": "Storm-wracked sky islands, crystal spires, and the fallen rulers who still guard them. Awaken the Galeborn Wyvern, then face the Hollow Queen.",
+  "authors": ["Crownfall Team"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/crownfall/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.crownfall.Crownfall"],
+    "client": ["com.crownfall.client.CrownfallClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
