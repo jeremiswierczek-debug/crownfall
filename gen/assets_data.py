@@ -130,8 +130,8 @@ hammer = {
     'display': {
         'thirdperson_righthand': {'rotation': [0, 90, 0], 'translation': [0, 6, 0.5], 'scale': [1, 1, 1]},
         'thirdperson_lefthand': {'rotation': [0, -90, 0], 'translation': [0, 6, 0.5], 'scale': [1, 1, 1]},
-        'firstperson_righthand': {'rotation': [0, 90, 15], 'translation': [1.5, 4.5, -1], 'scale': [0.8, 0.8, 0.8]},
-        'firstperson_lefthand': {'rotation': [0, -90, -15], 'translation': [1.5, 4.5, -1], 'scale': [0.8, 0.8, 0.8]},
+        'firstperson_righthand': {'rotation': [0, 90, 25], 'translation': [1, 1.5, 0], 'scale': [0.5, 0.5, 0.5]},
+        'firstperson_lefthand': {'rotation': [0, -90, -25], 'translation': [1, 1.5, 0], 'scale': [0.5, 0.5, 0.5]},
         'gui': {'rotation': [0, 0, -45], 'translation': [0, -1, 0], 'scale': [0.7, 0.7, 0.7]},
         'ground': {'rotation': [0, 0, 0], 'translation': [0, 2, 0], 'scale': [0.5, 0.5, 0.5]},
         'fixed': {'rotation': [0, 0, -45], 'translation': [0, -1, 0], 'scale': [0.75, 0.75, 0.75]},
